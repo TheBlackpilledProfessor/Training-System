@@ -1,0 +1,16 @@
+export const mobilityFlexibilityExercises = [
+  { name: "90/90 Hip Stretch", sets: 3, reps: null, duration: 45, category: "Hip Mobility", difficulty: "Intermediate", attributes: ["flexibility", "recovery"] },
+  { name: "Hip Circles", sets: 3, reps: 15, duration: null, category: "Hip Mobility", difficulty: "Beginner", attributes: ["flexibility", "coordination"] },
+  { name: "Hip Flexor Lunges", sets: 3, reps: 12, duration: null, category: "Hip Mobility", difficulty: "Beginner", attributes: ["flexibility", "strength"] },
+  { name: "Frog Stretch", sets: 3, reps: null, duration: 60, category: "Hip Mobility", difficulty: "Intermediate", attributes: ["flexibility", "recovery"] },
+  { name: "Deep Squat Hold", sets: 3, reps: null, duration: 60, category: "Hip Mobility", difficulty: "Intermediate", attributes: ["flexibility", "endurance"] },
+  { name: "Hip CARs", sets: 3, reps: 10, duration: null, category: "Hip Mobility", difficulty: "Intermediate", attributes: ["flexibility", "coordination", "agility"] },
+  { name: "Lying Hamstring Stretch", sets: 3, reps: null, duration: 45, category: "Hamstring Flexibility", difficulty: "Beginner", attributes: ["flexibility", "recovery"] },
+  { name: "Standing Toe Touches", sets: 3, reps: 12, duration: null, category: "Hamstring Flexibility", difficulty: "Beginner", attributes: ["flexibility"] },
+  { name: "Butterfly Stretch", sets: 3, reps: 20, duration: null, category: "Hip Flexibility", difficulty: "Beginner", attributes: ["flexibility", "recovery", "core", "coordination"] },
+  { name: "Side Lunges", sets: 3, reps: 12, duration: null, category: "Hip Mobility", difficulty: "Beginner", attributes: ["flexibility", "strength"] },
+  { name: "Leg Swings", sets: 3, reps: 20, duration: null, category: "Dynamic Warmup", difficulty: "Beginner", attributes: ["flexibility", "agility"] },
+  { name: "Walking Knee Hugs", sets: 3, reps: 12, duration: null, category: "Dynamic Warmup", difficulty: "Beginner", attributes: ["flexibility", "coordination"] },
+  { name: "High Kicks", sets: 3, reps: 15, duration: null, category: "Dynamic Warmup", difficulty: "Beginner", attributes: ["flexibility", "agility"] },
+  { name: "Crab Stretch", sets: 3, reps: null, duration: 60, category: "Hip Flexibility", difficulty: "Intermediate", attributes: ["flexibility", "recovery"] },
+];

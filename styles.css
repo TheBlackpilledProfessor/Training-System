@@ -1,0 +1,30 @@
+/* BASE STYLES MOVED TO styles/base.css */
+/* INITIALIZATION STYLES MOVED TO styles/init.css */
+/* LAYOUT STYLES MOVED TO styles/layout.css */
+/* STATS STYLES MOVED TO styles/stats.css */
+/* SKILLS STYLES MOVED TO styles/skills.css */
+/* TRAINING STYLES MOVED TO styles/training.css */
+/* LOGS STYLES MOVED TO styles/logs.css */
+/* MODAL STYLES MOVED TO styles/modals.css */
+/* MOBILE STYLES MOVED TO styles/mobile.css */
+
+/* This file is now a tombstone - all styles have been modularized */
+/* Import order preserved in index.html */
+
+/* Nutrition & Skincare styles */
+.meal-select {
+  margin-bottom: 0.5rem;
+}
+
+.water-glass {
+  flex: 1;
+  height: 30px;
+  border: 1px solid #666;
+  background: transparent;
+  transition: background 0.3s ease;
+}
+
+.water-glass.filled {
+  background: #4dabf7;
+  border-color: #4dabf7;
+}

@@ -1,0 +1,77 @@
+/* Global Styles & Reset */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #0a0a0a;
+  border-left: 1px solid #333;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #fff;
+  border-radius: 0;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #ccc;
+}
+
+body {
+  font-family: 'Space Mono', monospace;
+  background: #000;
+  color: #fff;
+  height: 100vh;
+  overflow: hidden;
+}
+
+/* Universal Dropdown Styling */
+select,
+.select-dropdown {
+  width: 100%;
+  padding: 0.75rem;
+  font-family: 'Space Mono', monospace;
+  font-size: 0.75rem;
+  background: #000;
+  color: #fff;
+  border: 1px solid #666;
+  cursor: pointer;
+  transition: all 0.15s;
+  appearance: none;
+  -webkit-appearance: none;
+  -moz-appearance: none;
+  background-image: url("data:image/svg+xml;charset=UTF-8,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='white' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3e%3cpolyline points='6 9 12 15 18 9'%3e%3c/polyline%3e%3c/svg%3e");
+  background-repeat: no-repeat;
+  background-position: right 0.75rem center;
+  background-size: 1em;
+  padding-right: 2.5rem;
+}
+
+select:hover,
+.select-dropdown:hover {
+  border-color: #fff;
+  background-color: #0a0a0a;
+}
+
+select:focus,
+.select-dropdown:focus {
+  outline: none;
+  background-color: #111;
+  border-color: #fff;
+}
+
+select option,
+.select-dropdown option {
+  background: #000;
+  color: #fff;
+  padding: 0.75rem;
+  font-size: 0.75rem;
+}

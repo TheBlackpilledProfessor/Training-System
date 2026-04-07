@@ -1,0 +1,353 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Training System</title>
+  <link rel="stylesheet" href="styles/base.css">
+  <link rel="stylesheet" href="styles/init.css">
+  <link rel="stylesheet" href="styles/layout.css">
+  <link rel="stylesheet" href="styles/stats.css">
+  <link rel="stylesheet" href="styles/skills.css">
+  <link rel="stylesheet" href="styles/training.css">
+  <link rel="stylesheet" href="styles/logs.css">
+  <link rel="stylesheet" href="styles/modals.css">
+  <link rel="stylesheet" href="styles/mobile.css">
+  <link href="https://fonts.googleapis.com/css2?family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <!-- System Initialization Screen -->
+  <div class="system-init active" id="systemInit">
+    <div class="init-content">
+      <div class="init-title">SYSTEM ACTIVATION</div>
+      <div class="init-subtitle">Your personal development engine is online</div>
+      <div class="init-bar">
+        <div class="init-progress"></div>
+      </div>
+      <div class="init-status">INITIALIZING...</div>
+    </div>
+  </div>
+
+  <!-- Main System Interface -->
+  <div class="main-system" id="mainSystem">
+    <div class="top-bar">
+      <div class="system-title">TRAINING SYSTEM</div>
+      <button class="hamburger-btn" id="hamburgerBtn">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+      <div class="system-menu" id="systemMenu">
+        <button class="menu-btn" id="statusBtn">STATUS</button>
+        <button class="menu-btn" id="skillsBtn">SKILLS</button>
+        <button class="menu-btn" id="missionsBtn">MISSIONS</button>
+        <button class="menu-btn" id="nutritionBtn">NUTRITION</button>
+        <button class="menu-btn" id="sleepBtn">SLEEP</button>
+        <button class="menu-btn" id="skincareBtn">SKINCARE</button>
+        <button class="menu-btn" id="achievementsBtn">LOGS</button>
+      </div>
+    </div>
+
+    <div class="main-content">
+      <!-- Player Status Panel -->
+      <div id="statusPanel" class="panel active">
+        <div class="panel-header">
+          PLAYER STATUS
+          <button class="help-icon" data-help="stats">ℹ️</button>
+        </div>
+        <div class="stats-grid">
+          <div class="stat-card">
+            <div class="stat-label">BODY</div>
+            <div class="stat-bar"><div class="stat-fill" id="bodyStat" style="width: 0%"></div></div>
+            <div class="stat-value" id="bodyValue">0/100</div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-label">MIND</div>
+            <div class="stat-bar"><div class="stat-fill" id="mindStat" style="width: 0%"></div></div>
+            <div class="stat-value" id="mindValue">0/100</div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-label">STAMINA</div>
+            <div class="stat-bar"><div class="stat-fill" id="staminaStat" style="width: 0%"></div></div>
+            <div class="stat-value" id="staminaValue">0/100</div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-label">FOCUS</div>
+            <div class="stat-bar"><div class="stat-fill" id="focusStat" style="width: 0%"></div></div>
+            <div class="stat-value" id="focusValue">0/100</div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-label">NUTRITION</div>
+            <div class="stat-bar"><div class="stat-fill" id="nutritionStat" style="width: 0%"></div></div>
+            <div class="stat-value" id="nutritionValue">0/100</div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-label">AESTHETICS</div>
+            <div class="stat-bar"><div class="stat-fill" id="aestheticsStat" style="width: 0%"></div></div>
+            <div class="stat-value" id="aestheticsValue">0/100</div>
+          </div>
+        </div>
+
+        <div class="panel-header" style="margin-top: 2rem;">
+          ATTRIBUTES (AUTO-PROGRESSION)
+          <button class="help-icon" data-help="attributes">ℹ️</button>
+        </div>
+        <div class="attributes">
+          <div class="attr-row-auto">
+            <div class="attr-name">STRENGTH (STR)</div>
+            <div class="attr-value" id="strengthValue">0</div>
+          </div>
+          <div class="attr-row-auto">
+            <div class="attr-name">ENDURANCE (END)</div>
+            <div class="attr-value" id="enduranceValue">0</div>
+          </div>
+          <div class="attr-row-auto">
+            <div class="attr-name">AGILITY (AGI)</div>
+            <div class="attr-value" id="agilityValue">0</div>
+          </div>
+          <div class="attr-row-auto">
+            <div class="attr-name">FLEXIBILITY (FLX)</div>
+            <div class="attr-value" id="flexibilityValue">0</div>
+          </div>
+          <div class="attr-row-auto">
+            <div class="attr-name">CORE STABILITY (COR)</div>
+            <div class="attr-value" id="coreValue">0</div>
+          </div>
+          <div class="attr-row-auto">
+            <div class="attr-name">PELVIC FLOOR (PEL)</div>
+            <div class="attr-value" id="pelvicValue">0</div>
+          </div>
+          <div class="attr-row-auto">
+            <div class="attr-name">SPEED (SPD)</div>
+            <div class="attr-value" id="speedValue">0</div>
+          </div>
+          <div class="attr-row-auto">
+            <div class="attr-name">COORDINATION (COO)</div>
+            <div class="attr-value" id="coordinationValue">0</div>
+          </div>
+          <div class="attr-row-auto">
+            <div class="attr-name">RECOVERY RATE (REC)</div>
+            <div class="attr-value" id="recoveryValue">0</div>
+          </div>
+          <div class="attr-row-auto">
+            <div class="attr-name">ADAPTATION (ADP)</div>
+            <div class="attr-value" id="adaptationValue">0</div>
+          </div>
+        </div>
+
+        <div class="panel-header" style="margin-top: 2rem;">
+          NUTRITION ATTRIBUTES
+          <button class="help-icon" data-help="nutrition">ℹ️</button>
+        </div>
+        <div class="attributes">
+          <div class="attr-row-auto">
+            <div class="attr-name">HYDRATION (HYD)</div>
+            <div class="attr-value" id="hydrationValue">0</div>
+          </div>
+          <div class="attr-row-auto">
+            <div class="attr-name">PROTEIN (PRO)</div>
+            <div class="attr-value" id="proteinValue">0</div>
+          </div>
+          <div class="attr-row-auto">
+            <div class="attr-name">GREENS (GRN)</div>
+            <div class="attr-value" id="greensValue">0</div>
+          </div>
+          <div class="attr-row-auto">
+            <div class="attr-name">CALORIES (CAL)</div>
+            <div class="attr-value" id="caloriesValue">0</div>
+          </div>
+          <div class="attr-row-auto">
+            <div class="attr-name">CONTROL (CTL)</div>
+            <div class="attr-value" id="controlValue">0</div>
+          </div>
+          <div class="attr-row-auto">
+            <div class="attr-name">MEAL CONSISTENCY (CNS)</div>
+            <div class="attr-value" id="mealConsistencyValue">0</div>
+          </div>
+        </div>
+
+        <div class="panel-header" style="margin-top: 2rem;">
+          SKINCARE ATTRIBUTES
+          <button class="help-icon" data-help="skincare">ℹ️</button>
+        </div>
+        <div class="attributes">
+          <div class="attr-row-auto">
+            <div class="attr-name">CLEANSE (CLN)</div>
+            <div class="attr-value" id="cleanseValue">0</div>
+          </div>
+          <div class="attr-row-auto">
+            <div class="attr-name">MOISTURIZE (MST)</div>
+            <div class="attr-value" id="moisturizeValue">0</div>
+          </div>
+          <div class="attr-row-auto">
+            <div class="attr-name">PROTECT (PRT)</div>
+            <div class="attr-value" id="protectValue">0</div>
+          </div>
+          <div class="attr-row-auto">
+            <div class="attr-name">TREAT (TRT)</div>
+            <div class="attr-value" id="treatValue">0</div>
+          </div>
+          <div class="attr-row-auto">
+            <div class="attr-name">SLEEP QUALITY (SLP-A)</div>
+            <div class="attr-value" id="sleepQualityValue">0</div>
+          </div>
+          <div class="attr-row-auto">
+            <div class="attr-name">SKINCARE CONSISTENCY (CNS-S)</div>
+            <div class="attr-value" id="skincareConsistencyValue">0</div>
+          </div>
+        </div>
+
+        <div class="panel-header" style="margin-top: 2rem;">
+          RECOVERY & READINESS
+          <button class="help-icon" data-help="recovery">ℹ️</button>
+        </div>
+        <div class="recovery-display" id="recoveryDisplay"></div>
+
+        <div class="panel-header" style="margin-top: 2rem;">PERFORMANCE RATIOS</div>
+        <div class="ratios-display" id="ratiosDisplay"></div>
+
+        <div class="panel-header" style="margin-top: 2rem;">WEAK POINT ANALYSIS</div>
+        <div class="weak-points-display" id="weakPointsDisplay"></div>
+
+        <div class="panel-header" style="margin-top: 2rem;">DAILY SYNERGY (ALL SYSTEMS)</div>
+        <div id="dailySynergyDisplay" style="background: #0a0a0a; border: 1px solid #333; padding: 1rem;"></div>
+
+        <div class="panel-header" style="margin-top: 2rem;">WEEKLY PROGRESS</div>
+        <div id="weeklyReview" class="weekly-review"></div>
+
+        <div class="panel-header" style="margin-top: 2rem;">DATA MANAGEMENT</div>
+        <div style="text-align: center; font-size: 0.7rem; opacity: 0.5; margin-bottom: 0.5rem;">
+          <span id="saveIndicator">Auto-save active</span>
+        </div>
+        <div class="data-controls">
+          <button class="data-btn" id="exportBtn">EXPORT BACKUP</button>
+          <button class="data-btn" id="importBtn">IMPORT BACKUP</button>
+          <input type="file" id="importFile" accept=".json" style="display: none;">
+        </div>
+        <div style="margin-top: 0.5rem;">
+          <button class="data-btn" id="resetAllBtn" style="width: 100%; border-color: #ff4444; color: #ff4444;">RESET ALL DATA</button>
+        </div>
+
+
+      </div>
+
+      <!-- Skills Panel -->
+      <div id="skillsPanel" class="panel">
+        <div class="panel-header">
+          SKILL TREE
+          <button class="help-icon" data-help="skills">ℹ️</button>
+        </div>
+        
+        <div class="skill-search-container">
+          <input type="text" id="skillSearch" class="skill-search-input" placeholder="Search skills...">
+          <div class="skill-filters">
+            <select id="skillDifficultyFilter" class="skill-filter-select">
+              <option value="">All Difficulties</option>
+              <option value="Beginner">Beginner</option>
+              <option value="Intermediate">Intermediate</option>
+              <option value="Advanced">Advanced</option>
+              <option value="Expert">Expert</option>
+            </select>
+            <button class="train-btn" id="clearSkillFiltersBtn">CLEAR</button>
+          </div>
+        </div>
+        
+        <div class="skill-tree" id="skillTree"></div>
+      </div>
+
+      <!-- Missions Panel -->
+      <div id="missionsPanel" class="panel">
+        <div class="panel-header">
+          MISSIONS
+          <button class="help-icon" data-help="missions">ℹ️</button>
+        </div>
+        <div class="mission-date" id="missionDate"></div>
+        
+        <div class="mission-search-container">
+          <input type="text" id="missionSearch" class="mission-search-input" placeholder="Search missions...">
+          <div class="mission-filters">
+            <select id="categoryFilter" class="mission-filter-select">
+              <option value="">All Categories</option>
+            </select>
+            <select id="difficultyFilter" class="mission-filter-select">
+              <option value="">All Difficulties</option>
+              <option value="Beginner">Beginner</option>
+              <option value="Intermediate">Intermediate</option>
+              <option value="Advanced">Advanced</option>
+              <option value="Expert">Expert</option>
+            </select>
+            <button class="train-btn" id="clearFiltersBtn">CLEAR</button>
+          </div>
+        </div>
+        
+        <div class="panel-header" style="margin-top: 1.5rem;">ACTIVE TRAINING</div>
+        <div class="training-card">
+          <div class="exercise-number" id="exerciseNumber">-</div>
+          <div class="exercise-category" id="exerciseCategory">-</div>
+          <h2 class="exercise-name" id="exerciseName">Select a mission to begin</h2>
+          <div class="exercise-info" id="exerciseInfo">-</div>
+          <div class="timer" id="timer">00:00</div>
+          <div class="training-controls">
+            <button class="train-btn" id="prevBtn">← PREV</button>
+            <button class="train-btn primary" id="timerBtn">START</button>
+            <button class="train-btn" id="nextBtn">NEXT →</button>
+          </div>
+          <button class="train-btn" id="completeBtn" style="margin-top: 0.5rem; width: 100%;">COMPLETE SESSION</button>
+        </div>
+        
+        <div class="panel-header" style="margin-top: 2rem;">MISSION LIBRARY</div>
+        <div class="missions-list" id="missionsList"></div>
+        
+        <div class="panel-header" style="margin-top: 2rem;">MANUAL EXERCISE</div>
+        <div class="manual-exercise-selector">
+          <select id="exerciseSelector" class="exercise-dropdown">
+            <option value="">Select an exercise...</option>
+          </select>
+          <button class="train-btn" id="loadExerciseBtn">LOAD</button>
+        </div>
+        
+        <!-- Scroll to top button -->
+        <button class="scroll-to-top" id="scrollToTopBtn" style="display: none;">↑</button>
+      </div>
+
+      <!-- Nutrition Panel -->
+      <div id="nutritionPanel" class="panel">
+      </div>
+
+      <!-- Sleep Panel -->
+      <div id="sleepPanel" class="panel">
+      </div>
+
+      <!-- Skincare Panel -->
+      <div id="skincarePanel" class="panel">
+      </div>
+
+      <!-- Achievements Panel -->
+      <div id="achievementsPanel" class="panel">
+        <div class="panel-header">PROGRESSION LOG</div>
+        <div class="log-tabs">
+          <button class="log-tab active" data-tab="achievements">ACHIEVEMENTS</button>
+          <button class="log-tab" data-tab="history">HISTORY</button>
+          <button class="log-tab" data-tab="challenges">CHALLENGES</button>
+          <button class="log-tab" data-tab="tutorial">TUTORIAL</button>
+          <button class="log-tab" data-tab="about">ABOUT</button>
+        </div>
+        <div class="log-content" id="logContent"></div>
+      </div>
+    </div>
+  </div>
+
+  <div id="notification" class="notification"></div>
+  
+  <!-- Custom Modal System -->
+  <div id="modalOverlay" class="modal-overlay">
+    <div class="modal-container">
+      <div class="modal-header" id="modalHeader">CONFIRM</div>
+      <div class="modal-content" id="modalContent"></div>
+      <div class="modal-actions" id="modalActions"></div>
+    </div>
+  </div>
+  
+  <script type="module" src="app.js"></script>
+</body>
+</html>

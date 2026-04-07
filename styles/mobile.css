@@ -1,0 +1,114 @@
+/* Mobile Responsive Styles */
+
+@media (max-width: 768px) {
+  .hamburger-btn {
+    display: flex;
+  }
+  
+  .system-menu {
+    position: fixed;
+    top: 0;
+    right: -100%;
+    width: 70%;
+    max-width: 300px;
+    height: 100vh;
+    background: #000;
+    border-left: 2px solid #fff;
+    flex-direction: column;
+    gap: 0;
+    padding: 4rem 0 0 0;
+    transition: right 0.3s ease;
+    z-index: 999;
+  }
+  
+  .system-menu.active {
+    right: 0;
+  }
+  
+  .menu-btn {
+    width: 100%;
+    font-size: 0.85rem;
+    padding: 1rem 1.5rem;
+    border: none;
+    border-bottom: 1px solid #333;
+    text-align: left;
+    border-radius: 0;
+  }
+  
+  .menu-btn.active {
+    background: #fff;
+    color: #000;
+  }
+}
+
+@media (max-width: 600px) {
+  .exercise-name {
+    font-size: 1.2rem;
+  }
+  
+  .timer {
+    font-size: 2rem;
+  }
+  
+  .log-tabs {
+    flex-wrap: wrap;
+  }
+  
+  .log-tab {
+    font-size: 0.7rem;
+    padding: 0.75rem 0.5rem;
+    flex: 0 0 calc(50% - 0.25rem);
+    min-width: 0;
+  }
+  
+  .modal-container {
+    width: 95%;
+  }
+  
+  .modal-content {
+    padding: 1rem;
+  }
+  
+  .manual-exercise-selector {
+    flex-direction: column;
+  }
+  
+  select,
+  .select-dropdown,
+  .exercise-dropdown {
+    font-size: 1rem;
+    padding: 1rem;
+    min-height: 48px;
+  }
+  
+  select option,
+  .select-dropdown option,
+  .exercise-dropdown option {
+    font-size: 1rem;
+    padding: 0.75rem;
+  }
+  
+  .mission-search-input {
+    font-size: 1rem;
+    padding: 1rem;
+  }
+  
+  .mission-filters {
+    flex-direction: column;
+    gap: 0.5rem;
+  }
+  
+
+  
+  .skill-search-input {
+    font-size: 1rem;
+    padding: 1rem;
+  }
+  
+  .skill-filters {
+    flex-direction: column;
+    gap: 0.5rem;
+  }
+  
+
+}
